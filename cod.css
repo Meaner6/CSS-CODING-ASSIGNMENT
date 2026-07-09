@@ -1,0 +1,22 @@
+h1 {color: blue;
+font: 900;}
+h1{text-align: center;}
+h1{font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+p{color: aquamarine;}
+h2{
+    color: rgb(165, 161, 42);
+}
+ol{
+    color: rgb(208, 226, 43);
+}
+body {
+    background-color: rgb(255, 0, 0);
+}
+ul{
+    color: gold;
+}
+h2{font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
